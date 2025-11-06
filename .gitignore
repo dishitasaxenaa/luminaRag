@@ -1,0 +1,15 @@
+venv 
+.env 
+uploads/
+faiss_index/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyz
+
+.env.example
